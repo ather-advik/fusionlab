@@ -1,5 +1,7 @@
 # FusionLab
 
+[Public source](https://github.com/ather-advik/fusionlab) · [Interactive workbench](https://ather-advik.github.io/fusionlab/)
+
 How do prescribed field geometry and numerical integration change apparent particle confinement in a simplified magnetic mirror?
 
 At step 0.08 in a uniform field, maximum relative energy drift was 7.35 for Euler, 9.04e-7 for RK4 and 1.11e-15 for Boris. Eight of twenty trajectories did not escape before the cap, and the discrete escape classifications agreed with the simple mirror criterion in all twenty cases.
